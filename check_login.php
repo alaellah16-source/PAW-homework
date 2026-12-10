@@ -1,5 +1,5 @@
 <?php    
-//-------------------- Full Name :Chennit Lina-----------------------------
+//-------------------- Full Name :Chennit Lina Grp:2-----------------------------
 // Q1:connect to the database
 $conn = mysqli_connect("localhost", "root", "", "attendance");
 
@@ -19,7 +19,7 @@ $result = mysqli_query($conn, $query);
 if(mysqli_num_rows($result) > 0){
     $user = mysqli_fetch_assoc($result);
 
-//---------------------- Full Name : Bousbia Ala Ellah----------------------------
+//---------------------- Full Name : Bousbia Ala Ellah  Grp:2----------------------------
 //Q4 :verify the password
 
     if(password_verify($password, $user['password'])) {
